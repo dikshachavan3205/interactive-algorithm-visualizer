@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+h1 {
+  margin: 20px 0;
+}
+
+.app{
+   height: 90%;
+   margin:20px auto;
+   text-align: center;
+   
+}
+
+#bars-container{
+    margin : auto;
+    height: 400px;
+    width:90%;
+    border: 2px solid #334155;
+    display: flex;
+    justify-content: center;
+    align-items:flex-end;
+    gap:5px;
+   
+}
+
+.bar {
+    width: 20px;
+    background: #38bdf8;
+}

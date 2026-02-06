@@ -34,3 +34,19 @@ function renderBars(array) {
 //run on load page
 const array = generateArray();
 renderBars(array);
+
+const resetBtn = document.getElementById("reset-btn");
+
+resetBtn.addEventListener("click",()=>{
+    const newArray = generateArray();
+    renderBars(newArray);
+});
+
+const speedSlider = document.getElementById("speed-slider");
+
+let speed = speedSlider.value;
+
+speedSlider.addEventListener("input", () => {
+  speed = speedSlider.value;
+  console.log("Speed:", speed);
+});

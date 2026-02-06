@@ -36,3 +36,21 @@ h1 {
     width: 20px;
     background: #38bdf8;
 }
+
+.controls{
+    margin-top: 20px;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #22c55e;
+    color: white;
+}
+
+button:hover{
+    background: #16a34a;
+}
